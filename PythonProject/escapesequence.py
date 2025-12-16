@@ -1,0 +1,5 @@
+print("This \t is \t a \t of \t space")
+print("line one \nline two")
+print("\"Do or do not. There is no try.\"")
+print('"When I said \'immediately\' I meant today!" said King Saul')
+print("All escape sequence contain a \\.")

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resource Library</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <header>
+    <h1>Resource Library</h1>
+    <p>Your one-stop platform for study materials.</p>
+  </header>
+  <section class="features">
+    <h2>Features of Our Learning Platform</h2>
+    <p>From resource sharing to collaborative study sessions, we work together to create an engaging learning environment.</p>
+  </section>
+  <section class="upload">
+    <h2>Upload and Share</h2>
+    <p>Contribute valuable study materials and help fellow students succeed.</p>
+    <a href="/upload" class="btn">Upload Now</a>
+  </section>
+  <section class="testimonials">
+    <h2>Testimonials</h2>
+    <div id="testimonial-slider">
+      <!-- PHP will populate this -->
+    </div>
+  </section>
+  <footer>
+    <p>&copy; 2025 Resource Library</p>
+  </footer>
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
